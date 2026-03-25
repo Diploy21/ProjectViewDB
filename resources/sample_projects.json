@@ -1,0 +1,91 @@
+[
+  {
+    "designation": "ERP-2025",
+    "start_date":  "2025-01-01T00:00:00",
+    "end_date":    "2025-12-31T23:59:59",
+    "comment":     "Full ERP system implementation"
+  },
+  {
+    "designation": "ERP-2025.Analysis",
+    "start_date":  "2025-01-01T00:00:00",
+    "end_date":    "2025-03-31T23:59:59",
+    "comment":     "Requirements analysis and architecture",
+    "parent":      "ERP-2025"
+  },
+  {
+    "designation": "ERP-2025.Analysis.Interviews",
+    "start_date":  "2025-01-05T00:00:00",
+    "end_date":    "2025-01-31T23:59:59",
+    "comment":     "Stakeholder interviews",
+    "parent":      "ERP-2025.Analysis"
+  },
+  {
+    "designation": "ERP-2025.Analysis.Docs",
+    "start_date":  "2025-02-01T00:00:00",
+    "end_date":    "2025-03-15T23:59:59",
+    "comment":     "Writing requirements documentation",
+    "parent":      "ERP-2025.Analysis"
+  },
+  {
+    "designation": "ERP-2025.Development",
+    "start_date":  "2025-04-01T00:00:00",
+    "end_date":    "2025-09-30T23:59:59",
+    "comment":     "Core system development",
+    "parent":      "ERP-2025"
+  },
+  {
+    "designation": "ERP-2025.Dev.Backend",
+    "start_date":  "2025-04-01T00:00:00",
+    "end_date":    "2025-07-31T23:59:59",
+    "comment":     "REST API and database layer",
+    "parent":      "ERP-2025.Development"
+  },
+  {
+    "designation": "ERP-2025.Dev.Frontend",
+    "start_date":  "2025-05-01T00:00:00",
+    "end_date":    "2025-09-30T23:59:59",
+    "comment":     "Web and mobile UI",
+    "parent":      "ERP-2025.Development"
+  },
+  {
+    "designation": "ERP-2025.Dev.Backend.Auth",
+    "start_date":  "2025-04-01T00:00:00",
+    "end_date":    "2025-04-30T23:59:59",
+    "comment":     "Authentication and authorisation module",
+    "parent":      "ERP-2025.Dev.Backend"
+  },
+  {
+    "designation": "ERP-2025.Testing",
+    "start_date":  "2025-08-01T00:00:00",
+    "end_date":    "2025-10-31T23:59:59",
+    "comment":     "QA testing cycles",
+    "parent":      "ERP-2025"
+  },
+  {
+    "designation": "ERP-2025.GoLive",
+    "start_date":  "2025-11-01T00:00:00",
+    "end_date":    "2025-12-31T23:59:59",
+    "comment":     "Production rollout and stabilisation",
+    "parent":      "ERP-2025"
+  },
+  {
+    "designation": "INFRA-2025",
+    "start_date":  "2025-03-01T00:00:00",
+    "end_date":    "2025-11-30T23:59:59",
+    "comment":     "Infrastructure upgrade programme"
+  },
+  {
+    "designation": "INFRA-2025.Network",
+    "start_date":  "2025-03-01T00:00:00",
+    "end_date":    "2025-06-30T23:59:59",
+    "comment":     "Network equipment refresh",
+    "parent":      "INFRA-2025"
+  },
+  {
+    "designation": "INFRA-2025.Cloud",
+    "start_date":  "2025-05-01T00:00:00",
+    "end_date":    "2025-11-30T23:59:59",
+    "comment":     "Cloud migration",
+    "parent":      "INFRA-2025"
+  }
+]
